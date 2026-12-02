@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover beautiful fashion, home products, accessories and everyday essentials at Tahir Online Shopping Pakistan.">
+<title>Tahir Online Shopping | Pakistan</title>
+<style>
+:root {
+  --dark:#182b27;
+  --green:#087e61;
+  --gold:#e8b85c;
+  --cream:#fffaf1;
+  --text:#29332f;
+}
+*{box-sizing:border-box}
+body{
+ margin:0;font-family:Arial,sans-serif;
+ background:#fff;color:var(--text)
+}
+header{
+ background:var(--dark);color:white;
+ padding:17px 5%;display:flex;
+ justify-content:space-between;align-items:center;
+ gap:12px;flex-wrap:wrap
+}
+.logo{font-size:22px;font-weight:800}
+.logo span{color:var(--gold)}
+header a{color:white;text-decoration:none}
+nav{display:flex;gap:17px;flex-wrap:wrap;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{
+ background:linear-gradient(120deg,#173d32,#087e61);
+ color:white;text-align:center;padding:65px 18px
+}
+.hero h1{font-size:36px;margin:0 0 15px}
+.hero p{font-size:16px;line-height:1.7;max-width:550px;margin:0 auto 25px}
+.btn{
+ display:inline-block;background:var(--gold);color:#182b27;
+ padding:13px 23px;border-radius:30px;
+ text-decoration:none;font-weight:bold
+}
+.features{
+ display:flex;justify-content:center;gap:25px;
+ flex-wrap:wrap;background:var(--cream);
+ padding:17px 10px;font-size:13px
+}
+section{padding:35px 5%}
+.heading{text-align:center;margin-bottom:25px}
+.heading h2{margin-bottom:8px;color:var(--dark)}
+.heading p{color:#777;font-size:14px}
+.categories{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:12px;max-width:850px;margin:auto
+}
+.category{
+ background:var(--cream);padding:20px 8px;
+ text-align:center;border-radius:13px;
+ text-decoration:none;color:var(--dark);
+ font-weight:bold;border:1px solid #f1e9d9
+}
+.category span{display:block;font-size:29px;margin-bottom:8px}
+.search{
+ display:block;width:100%;max-width:500px;
+ margin:20px auto;padding:14px;
+ border:1px solid #ddd;border-radius:30px;
+ font-size:15px;outline-color:var(--green)
+}
+.filters{
+ display:flex;justify-content:center;gap:9px;
+ flex-wrap:wrap;margin-bottom:25px
+}
+.filters button{
+ border:1px solid var(--green);background:white;
+ color:var(--green);padding:9px 17px;
+ border-radius:22px;cursor:pointer
+}
+.filters button.active,.filters button:hover{
+ background:var(--green);color:white
+}
+.products{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:17px
+}
+.product{
+ border:1px solid #eee;border-radius:14px;
+ overflow:hidden;background:white;
+ box-shadow:0 3px 12px #00000009
+}
+.product-art{
+ height:145px;display:flex;align-items:center;
+ justify-content:center;font-size:65px;
+ background:linear-gradient(140deg,#fff5df,#e7f3ec)
+}
+.product-info{padding:15px}
+.product h3{font-size:15px;line-height:1.45;min-height:43px;margin:0 0 12px}
+.product .category-label{font-size:11px;color:var(--green);font-weight:bold}
+.shop-btn{
+ display:block;text-align:center;
+ padding:11px;background:var(--green);
+ color:white;text-decoration:none;
+ border-radius:8px;font-size:13px;font-weight:bold
+}
+.shop-btn:hover{background:var(--dark)}
+.empty{text-align:center;color:#777;grid-column:1/-1}
+.about{
+ background:var(--cream);text-align:center;
+ line-height:1.8
+}
+footer{
+ background:var(--dark);color:white;
+ padding:30px 5%;text-align:center;font-size:13px;
+ line-height:2
+}
+footer a{color:var(--gold);text-decoration:none}
+@media(max-width:650px){
+ .hero h1{font-size:29px}
+ .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .product-art{height:120px}
+ .product-info{padding:11px}
+ .product h3{font-size:13px}
+ nav{gap:11px}
+}
+@media(max-width:360px){
+ .products{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">TAHIR <span>ONLINE</span></div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#categories">Categories</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+ </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+ <h1>Welcome to Tahir Online Shopping</h1>
+ <p>Discover stylish fashion, beautiful accessories and useful products for your everyday life.</p>
+ <a class="btn" href="#products">Explore Products →</a>
+</div>
+
+<div class="features">
+ <span>🛍️ Shopping Made Easy</span>
+ <span>🇵🇰 Pakistan Focused</span>
+ <span>✨ Products for Everyday Life</span>
+</div>
+
+<section id="categories">
+ <div class="heading">
+  <h2>Shop By Category</h2>
+  <p>Explore our shopping collections</p>
+ </div>
+ <div class="categories">
+  <a class="category" href="#products" onclick="filterProducts('Fashion')"><span>👗</span>Fashion</a>
+  <a class="category" href="#products" onclick="filterProducts('Bags')"><span>👜</span>Bags</a>
+  <a class="category" href="#products" onclick="filterProducts('Beauty')"><span>💄</span>Beauty</a>
+  <a class="category" href="#products" onclick="filterProducts('Home')"><span>🏠</span>Home</a>
+  <a class="category" href="#products" onclick="filterProducts('Electronics')"><span>🎧</span>Electronics</a>
+  <a class="category" href="#products" onclick="filterProducts('Accessories')"><span>💎</span>Accessories</a>
+ </div>
+</section>
+
+<section id="products">
+ <div class="heading">
+  <h2>Featured Products</h2>
+  <p>Find something special for yourself</p>
+ </div>
+
+ <input class="search" id="search" type="search"
+ placeholder="🔍 Search products..." oninput="renderProducts()">
+
+ <div class="filters">
+  <button class="active" onclick="filterProducts('All',this)">All</button>
+  <button onclick="filterProducts('Fashion',this)">Fashion</button>
+  <button onclick="filterProducts('Bags',this)">Bags</button>
+  <button onclick="filterProducts('Home',this)">Home</button>
+  <button onclick="filterProducts('Electronics',this)">Electronics</button>
+  <button onclick="filterProducts('Accessories',this)">Accessories</button>
+ </div>
+
+ <div class="products" id="productList"></div>
+</section>
+
+<section class="about" id="about">
+ <div class="heading"><h2>About Tahir Online Shopping</h2></div>
+ <p>
+  Tahir Online Shopping brings together interesting products
+  and everyday shopping ideas in one convenient place.
+  Explore our collections and visit the product shopping links
+  to see current prices and availability.
+ </p>
+</section>
+</main>
+
+<footer>
+ <h2>TAHIR ONLINE SHOPPING</h2>
+ <p>Your Shopping Destination in Pakistan</p>
+ <p>
+  <a href="#home">Home</a> |
+  <a href="#products">Products</a> |
+  <a href="#about">About Us</a>
+ </p>
+ <p>Affiliate Disclosure: Some product links are affiliate links.
+  We may earn a commission from qualifying purchases at no
+  additional cost to you.
+ </p>
+ <p>© 2026 Tahir Online Shopping. All rights reserved.</p>
+</footer>
+
+<script>
+const products = [
+ {
+  name:"Luxury Cotton Embroidered Pillow Cover",
+  category:"Home",icon:"🛏️",
+  url:"https://www.markaz.app/shop/product/luxury-cotton-embroidered-pillow-cover-elegant-button-closure/100000011"
+ },
+ {
+  name:"Bluetooth Wireless Sports Neckband Headset",
+  category:"Electronics",icon:"🎧",
+  url:"https://www.markaz.app/shop/product/bluetooth-headset-wireless-neck-hanging-sports-binaural-in-ear/100000067"
+ },
+ {
+  name:"Bottle Cleaning Brush",
+  category:"Home",icon:"🧽",
+  url:"https://www.markaz.app/shop/product/bottle-cleaning-brush/785849"
+ },
+ {
+  name:"Beige Pleated Shoulder Crossbody Bag",
+  category:"Bags",icon:"👜",
+  url:"https://www.markaz.app/shop/product/fashion-texture-pleated-shoulder"
+ },
+ {
+  name:"Women's Beige Leather Shoulder Bag",
+  category:"Bags",icon:"👛",
+  url:"https://www.markaz.app/shop/product/womens-beige-leather-shoulder-bag/719900"
+ },
+ {
+  name:"Women's Leather Plain Shoulder Bag",
+  category:"Bags",icon:"👜",
+  url:"https://www.markaz.app/shop/product/womens-leather-plain-shoulder-bag/786301"
+ }
+];
+
+let selectedCategory="All";
+
+function filterProducts(category,button){
+ selectedCategory=category;
+ document.querySelectorAll(".filters button").forEach(b=>b.classList.remove("active"));
+ if(button) button.classList.add("active");
+ else {
+  const buttons=[...document.querySelectorAll(".filters button")];
+  const match=buttons.find(b=>b.textContent.trim()===category);
+  if(match)match.classList.add("active");
+ }
+ renderProducts();
+}
+
+function renderProducts(){
+ const search=document.getElementById("search").value.toLowerCase();
+ const filtered=products.filter(p=>
+  (selectedCategory==="All"||p.category===selectedCategory)&&
+  p.name.toLowerCase().includes(search)
+ );
+
+ const list=document.getElementById("productList");
+ if(!filtered.length){
+  list.innerHTML='<p class="empty">No matching products found.</p>';
+  return;
+ }
+
+ list.innerHTML=filtered.map(p=>`
+  <article class="product">
+   <div class="product-art">${p.icon}</div>
+   <div class="product-info">
+    <div class="category-label">${p.category.toUpperCase()}</div>
+    <h3>${p.name}</h3>
+    <a class="shop-btn" href="${p.url}${p.url.includes('?')?'&':'?'}afd=11319" target="_blank" rel="noopener sponsored">View Product →</a>
+   </div>
+  </article>
+ `).join("");
+}
+renderProducts();
+</script>
+</body>
+</html>
